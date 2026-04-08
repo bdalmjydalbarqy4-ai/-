@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>السيرة الذاتية | عبدالمجيد حميد البارقي</title>
+    <style>
+        :root {
+            --primary: #0f172a;
+            --secondary: #38bdf8;
+            --accent: #0ea5e9;
+            --bg: #f8fafc;
+            --text: #1e293b;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .resume-card {
+            max-width: 850px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            overflow: hidden;
+            border: 1px solid #e2e8f0;
+        }
+
+        header {
+            background: var(--primary);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.2rem;
+            letter-spacing: -0.5px;
+        }
+
+        header p {
+            color: var(--secondary);
+            font-size: 1.1rem;
+            margin: 10px 0 0;
+            font-weight: 500;
+        }
+
+        .contact-info {
+            background: #1e293b;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            border-bottom: 4px solid var(--accent);
+        }
+
+        .contact-info span {
+            color: #cbd5e1;
+            font-size: 0.85rem;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        section {
+            margin-bottom: 35px;
+        }
+
+        h2 {
+            font-size: 1.3rem;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-bottom: 2px solid #f1f5f9;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .project-item {
+            margin-bottom: 25px;
+            padding-right: 15px;
+            border-right: 3px solid var(--secondary);
+        }
+
+        .project-title {
+            font-weight: bold;
+            font-size: 1.1rem;
+            color: var(--primary);
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .project-role {
+            color: var(--accent);
+            font-size: 0.9rem;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-badge {
+            background: #f1f5f9;
+            color: var(--primary);
+            padding: 6px 14px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            border: 1px solid #e2e8f0;
+        }
+
+        @media (max-width: 600px) {
+            .content { padding: 20px; }
+            header h1 { font-size: 1.7rem; }
+        }
+
+        @media print {
+            body { padding: 0; background: white; }
+            .resume-card { box-shadow: none; border: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="resume-card">
+        <header>
+            <h1>عبدالمجيد حميد البارقي</h1> <p>متخصص تقنية معلومات ومطور أنظمة أتمتة</p> </header>
+
+        <div class="contact-info">
+            <span>📍 اليمن، عدن</span>
+            <span>📧 abdu@example.com</span>
+            <span>🚀 مشروع Abdu.net</span> </div>
+
+        <div class="content">
+            <section>
+                <h2>الخلاصة المهنية</h2>
+                <p>
+                    خبير تقني متخصص في بناء الأنظمة المستقلة وأتمتة العمليات (Automation). أمتلك خبرة واسعة في تطوير واجهات إدارة الشبكات البرمجية، ودمج أدوات الذكاء الاصطناعي لتحسين كفاءة العمل التقني. </p>
+            </section>
+
+            <section>
+                <h2>المشاريع الرئيسية</h2>
+                
+                <div class="project-item">
+                    <div class="project-title">
+                        <span>مشروع Abdu.net</span> <span>2025</span>
+                    </div>
+                    <div class="project-role">نظام إدارة مزودي خدمة الإنترنت (ISP)</div>
+                    <ul>
+                        <li>تطوير بوابة Wi-Fi متكاملة تدعم إدارة القسائم (Vouchers). </li>
+                        <li>بناء لوحات تحكم إدارية برمجية معقدة تصل إلى آلاف الأسطر البرمجية لضمان الاستقرار. </li>
+                    </ul>
+                </div>
+
+                <div class="project-item">
+                    <div class="project-title">
+                        <span>مشروع AbduAI</span> <span>2025</span>
+                    </div>
+                    <div class="project-role">تطوير وكلاء ذكاء اصطناعي مستقلين</div>
+                    <ul>
+                        <li>تصميم وكيل ذكي قادر على التخطيط الذاتي وتنفيذ المهام التقنية المؤتمتة. </li>
+                        <li>الربط المتقدم بين أدوات n8n، Slack، وقواعد البيانات لتحليل البيانات آلياً. </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section>
+                <h2>المهارات التقنية</h2>
+                <div class="skills-container">
+                    <span class="skill-badge">Python / Go / Java</span> <span class="skill-badge">أتمتة n8n</span> <span class="skill-badge">إدارة الشبكات و ISP</span> <span class="skill-badge">تطوير الويب (Frontend & Backend)</span> <span class="skill-badge">إنتاج المحتوى الرقمي</span> <span class="skill-badge">هندسة الأوامر (Prompt Engineering)</span>
+                </div>
+            </section>
+
+            <section>
+                <h2>التعليم والاهتمامات</h2>
+                <p>
+                    مختص في تقنية المعلومات (IT) مع شغف مستمر بمتابعة تطورات العتاد (Hardware) مثل تقنيات OLED ووصلات USB الحديثة، بالإضافة إلى دراسة المنطق الرقمي (Logic Gates). </p>
+            </section>
+        </div>
+    </div>
+
+</body>
+</html> 
